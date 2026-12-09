@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en-ca">
+ <head>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Irish+Grover&family=Mountains+of+Christmas:wght@400;700&display=swap" rel="stylesheet">
@@ -8,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Irish+Grover&family=Judson:ital,wght@0,400;0,700;1,400&family=Mountains+of+Christmas:wght@400;700&display=swap" rel="stylesheet">
   
-  <head>
+  
     <title> hai </title>
   </head>
 
@@ -32,11 +33,18 @@
       font-family: "Irish Grover";
       text-align: center;
     }
+    
+    h3{
+      font-family: "Irish Grover";
+      font-size: 40px;
+       color: #663345;
+      text-align: center;
+    }
 
     p {
       color: #94546a;
       
-      font-size: 20px;
+    font-size: 20px;
       font-family: "judson";
       text-align: center;
       margin: 0px 200px;
@@ -45,8 +53,20 @@
       .banner{
       background-image: url("backgroundimage.jpg");
         background-size: cover;
-        margin-top: 0px;
+        background-position: center-top;
         min-height: 150px;
+    }
+    
+    .container {
+            display: grid;
+            grid-template-columns: 33.33% 33.33% 33.33%;
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+    .grid-item{
+    max-width: 300px;
+   
     }
 
     ul {
@@ -55,7 +75,7 @@
       font-size: 40px;
       display: flex;
       list-style: none;
-      padding: 0px 350px;
+      padding: 50px 350px;
 
       text-decoration: none;
     }
@@ -65,12 +85,12 @@
      }
      
      ul li a {
-      color: #663345;
+      color: #3C1C1C;
       text-decoration: none;
     }
     
     li a:hover{
-      color: hsl(331, 100%, 50%); 
+      color: white; 
       }
   </style>
   <body>
@@ -82,5 +102,17 @@
         <li><a href="commissions.html"> commissions</a></li>
       </ul>
     </nav> </div>
+    
+    <h2> My Comics </h2>
+    
+    <h3>Two Panel Comics</h3>
+    <p>
+      Balancing posting art online every two days with student life, it is hard to create comics from scratch in time for weekly deadlines while still keeping them high quality. To mitigate this, I began doing two panel comics that were flexible enough for jokes and more character driven content, while maintaining a short turn around time. These were also my first attempts at more artistic panel decorations, which made comics feel more like a full art piece rather than two joined drawings.
+    </p>
+     <div class="container">
+        <div class="grid-item"> <img src="twopanel1.jpg" alt="comic of the scoop trio"> </div>
+        <div class="grid-item"></div>
+        <div class="grid-item"></div>
+    
   </body>
 </html>
